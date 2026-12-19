@@ -76,7 +76,8 @@ Deposits are currently recorded in paper notebooks. This causes calculation erro
 
 ---
 
-## 4. Process Flow
+## 4. Process Flow and Use Case
+## 4.1 Flow Diagram
 
 ```mermaid
 flowchart TD
@@ -90,6 +91,8 @@ flowchart TD
     G --> H[System saves transaction and updates balance]
     H --> I[System shows deposit receipt]
 ```
+## 4.2 Use Case Diagram
+
 
 ---
 
