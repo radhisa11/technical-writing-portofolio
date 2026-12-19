@@ -96,7 +96,7 @@ flowchart TD
 ![use case diagram](images/waste-bank-system.drawio.png)
 
 
-*Figure 1. Use Case Diagram
+*Figure 1. Use Case Diagram*
 
 ---
 
