@@ -91,8 +91,10 @@ flowchart TD
     G --> H[System saves transaction and updates balance]
     H --> I[System shows deposit receipt]
 ```
-## 4.2 Use Case Diagram
 
+## 4.2 Use Case Diagram
+![use case diagram](images/waste-bank-system.drawio.png)
+*Figure 1. Use Case Diagram
 
 ---
 
